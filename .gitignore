@@ -1,0 +1,10 @@
+.gradle/
+.gradle-agent/
+.tools/
+**/build/
+local.properties
+*.jks
+*.keystore
+*.apk
+*.aab
+.idea/

@@ -1,0 +1,25 @@
+<resources>
+    <style name="ArtworkEditorTheme" parent="AppTheme">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="CardDialogAnimation">
+        <item name="android:windowEnterAnimation">@anim/card_dialog_enter</item>
+        <item name="android:windowExitAnimation">@anim/card_dialog_exit</item>
+    </style>
+    <style name="ScannerTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorAccent">#B5E4C7</item>
+    </style>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/wallet_accent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/wallet_background</item>
+        <item name="android:statusBarColor">@color/wallet_background</item>
+        <item name="android:navigationBarColor">@color/wallet_background</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

@@ -1,0 +1,5 @@
+Mode: built-in image_gen tool. Source: wallet-icon-source.png.
+Yandex OAuth upload: yandex-service-icon.png (256x256 PNG, resized from source).
+
+Final prompt:
+Use case: logo-brand. Create a single polished square raster service icon for a personal Android loyalty-card wallet app called Мои карты. No text or letters. Centered simple recognizable cream wallet/card holder holding two slightly fanned mint and pale cream loyalty cards, front card with a small clean dark-green barcode motif. Rich forest green #315B49 full-bleed square background, softly rounded cream shapes, restrained subtle depth, crisp flat graphic with gentle highlights. Friendly modern premium utility app aesthetic, thick simple silhouettes legible at 48px, generous 18% safe margins. Exactly one icon filling square canvas, front view, no mockup, no border, no watermark, no extraneous objects. 1024x1024.

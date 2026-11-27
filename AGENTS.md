@@ -24,7 +24,7 @@
 
 - `powershell -ExecutionPolicy Bypass -File scripts/test.ps1` — проверки ядра на JDK без Android SDK, в том числе слияния, удаления, порядка и ограничений размера.
 - `powershell -ExecutionPolicy Bypass -File scripts/test-barcodes.ps1` — проверки кодирования и распознавания штрихкодов. Скрипту нужен ZXing Core 3.5.3 в пользовательском кэше Gradle.
-- `.\gradlew.bat assembleDebug` — сборка APK на Windows. Используй JDK 17 или 21 и Android SDK Platform 36. Настройка SDK и OAuth описана в `README.md`.
+- `.\gradlew.bat assembleDebug` — сборка APK на Windows. Используй JDK 17 или 21 и Android SDK Platform 36. Настройка SDK и OAuth описана в `docs/BUILD.md`.
 - `.\gradlew.bat assembleDebug assembleDebugAndroidTest` — сборка приложения и тестового APK. После установки обоих APK в тестовом окружении запусти `adb shell am instrument -w ru.bonuscard.wallet.test/ru.bonuscard.wallet.ImageImportInstrumentation`. Тесты охватывают импорт с изображений, показ кодов, оформление, чтение и запись формата и интерфейс синхронизации.
 
 Проверки камеры, считывания с экрана кассовым сканером и реального обмена с Яндекс Диском выполняй отдельно, когда они относятся к задаче и доступны устройство и тестовый аккаунт.
